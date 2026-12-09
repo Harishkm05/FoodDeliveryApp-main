@@ -1,0 +1,11 @@
+.food-display h1 {
+  font-size: 30px;
+  font-style: normal;
+  font-weight:500;
+}
+.fooditms{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}

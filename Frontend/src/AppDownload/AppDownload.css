@@ -1,0 +1,23 @@
+.appdownload{
+    margin: auto auto;
+    margin-top:70px;
+    font-size: max(3vw,20px);
+    text-align: center;
+    font-weight: 500;
+}
+.app-store{
+    display: flex;
+    justify-content: center;
+    gap: max(2vw,10px);
+    margin-top: 20px;
+    margin-bottom: 50px;
+    cursor: pointer;
+  
+}
+.app-img{
+    width: max(5vw,110px); 
+    transition: 0.5s;
+}
+.app-store img:hover{
+     transform: scale(1.1);
+}

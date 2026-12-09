@@ -1,0 +1,21 @@
+.Container {
+    background-color: #323232;
+    margin-bottom: 0;
+    color: white;
+    margin-top: 20px;
+  
+    
+}
+.list{
+    list-style: none;
+    font-weight:200;
+}
+.foodpara{
+    font-weight: 200;
+}@media (max-width:'750px'){
+    
+    
+}
+
+
+  
